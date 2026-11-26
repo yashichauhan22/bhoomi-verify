@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="doc-desk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#24382a" />
+      <stop offset="100%" stop-color="#18271d" />
+    </linearGradient>
+    <linearGradient id="stamp-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffef9" />
+      <stop offset="100%" stop-color="#f5ede0" />
+    </linearGradient>
+    <filter id="doc-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0a120c" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#doc-desk)" />
+  
+  <!-- Subtle Desk Survey Mat Grid -->
+  <g stroke="#395741" stroke-width="0.8" opacity="0.3">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="0" y1="500" x2="800" y2="500" />
+  </g>
+
+  <!-- Underneath Stack of Historical Deeds -->
+  <g transform="translate(180, 50) rotate(-4)" filter="url(#doc-shadow)">
+    <rect width="360" height="490" rx="8" fill="#ebe0ce" stroke="#cfc0a8" stroke-width="1.5" />
+    <rect x="30" y="30" width="300" height="40" fill="#cfbfa6" opacity="0.4" />
+  </g>
+  <g transform="translate(230, 40) rotate(3)" filter="url(#doc-shadow)">
+    <rect width="360" height="490" rx="8" fill="#f4ede1" stroke="#ded2bd" stroke-width="1.5" />
+  </g>
+
+  <!-- Top Active Non-Judicial Registered Deed -->
+  <g transform="translate(210, 45)" filter="url(#doc-shadow)">
+    <rect width="380" height="510" rx="8" fill="url(#stamp-paper)" stroke="#d9cbba" stroke-width="1.5" />
+    
+    <!-- Indian Non-Judicial Stamp Paper Decorative Header -->
+    <rect x="25" y="25" width="330" height="110" rx="4" fill="#6a3520" />
+    <rect x="30" y="30" width="320" height="100" rx="3" fill="#c8693f" />
+    
+    <!-- Emblem & Decorative Vignette -->
+    <circle cx="190" cy="70" r="26" fill="#fbf7ec" stroke="#6a3520" stroke-width="2" />
+    <text x="190" y="74" text-anchor="middle" font-family="serif" font-size="14" font-weight="700" fill="#6a3520">₹500</text>
+    <text x="190" y="112" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="800" fill="#fbf7ec" letter-spacing="2">INDIA NON JUDICIAL</text>
+    <text x="190" y="124" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="600" fill="#fbf7ec">GOVERNMENT OF KARNATAKA / REVENUE</text>
+
+    <!-- Barcode & e-Stamp Certificate Stamp -->
+    <rect x="25" y="145" width="180" height="30" fill="#ede3d2" rx="3" />
+    <!-- Barcode lines -->
+    <g stroke="#1d261e" stroke-width="2">
+      <line x1="35" y1="150" x2="35" y2="170" />
+      <line x1="40" y1="150" x2="40" y2="170" stroke-width="3" />
+      <line x1="47" y1="150" x2="47" y2="170" />
+      <line x1="52" y1="150" x2="52" y2="170" stroke-width="4" />
+      <line x1="60" y1="150" x2="60" y2="170" />
+      <line x1="68" y1="150" x2="68" y2="170" stroke-width="2.5" />
+      <line x1="75" y1="150" x2="75" y2="170" />
+      <line x1="82" y1="150" x2="82" y2="170" stroke-width="3" />
+      <line x1="90" y1="150" x2="90" y2="170" />
+      <line x1="96" y1="150" x2="96" y2="170" stroke-width="1.5" />
+    </g>
+    <text x="108" y="165" font-family="monospace" font-size="9" fill="#2b3b2f">IN-KA78921400</text>
+
+    <!-- Sub-Registrar Red Embossed Circular Seal -->
+    <g transform="translate(295, 175)">
+      <circle r="36" fill="none" stroke="#ba3222" stroke-width="2.5" stroke-dasharray="4 2" />
+      <circle r="30" fill="none" stroke="#ba3222" stroke-width="1.2" />
+      <text x="0" y="-8" text-anchor="middle" font-family="sans-serif" font-size="7" font-weight="700" fill="#ba3222">SUB-REGISTRAR</text>
+      <text x="0" y="4" text-anchor="middle" font-family="monospace" font-size="8" font-weight="800" fill="#ba3222">BENGALURU URBAN</text>
+      <text x="0" y="15" text-anchor="middle" font-family="sans-serif" font-size="7" fill="#ba3222">BOOK-I / 2021</text>
+    </g>
+
+    <!-- Legal Conveyance Deed Text Body Lines -->
+    <g fill="#4a574d" opacity="0.6">
+      <rect x="25" y="235" width="330" height="7" rx="2" />
+      <rect x="25" y="252" width="310" height="7" rx="2" />
+      <rect x="25" y="269" width="330" height="7" rx="2" />
+      <rect x="25" y="286" width="280" height="7" rx="2" />
+      <rect x="25" y="303" width="320" height="7" rx="2" />
+      <rect x="25" y="320" width="300" height="7" rx="2" />
+      <rect x="25" y="337" width="330" height="7" rx="2" />
+      <rect x="25" y="354" width="260" height="7" rx="2" />
+    </g>
+
+    <!-- Green AI OCR Extraction Highlighting Box -->
+    <rect x="22" y="375" width="336" height="52" rx="4" fill="#729777" fill-opacity="0.18" stroke="#3d6848" stroke-width="1.5" stroke-dasharray="4 3" />
+    <text x="32" y="392" font-family="monospace" font-size="9" font-weight="700" fill="#2d4834">AI OCR EXTRACTED: SCHEDULE 'A' PROPERTY</text>
+    <text x="32" y="408" font-family="monospace" font-size="10" font-weight="800" fill="#1b2e21">Plot No. 214/3, Khata No. 582, Survey 58</text>
+    <text x="32" y="420" font-family="sans-serif" font-size="8" fill="#4d6152">Recorded Area: 4,560 Sq Ft · Freehold</text>
+
+    <!-- Signatures & Biometric Thumbprint -->
+    <path d="M 40,460 Q 60,445 80,465 T 130,455" stroke="#162947" stroke-width="2" fill="none" />
+    <path d="M 40,470 Q 70,460 110,475" stroke="#162947" stroke-width="1.5" fill="none" />
+    <text x="40" y="488" font-family="sans-serif" font-size="8" fill="#58675c">Vendor (Seller)</text>
+
+    <!-- Biometric Blue Thumb Impression -->
+    <ellipse cx="300" cy="465" rx="16" ry="22" fill="#294d75" opacity="0.35" />
+    <path d="M 292,455 C 295,450 305,450 308,455 C 310,465 290,475 300,482" stroke="#1b3452" stroke-width="1.2" fill="none" opacity="0.6" />
+    <text x="282" y="495" font-family="sans-serif" font-size="8" fill="#58675c">Purchaser</text>
+  </g>
+</svg>

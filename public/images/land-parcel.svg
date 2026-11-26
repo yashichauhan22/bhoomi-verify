@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="gis-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#243828" />
+      <stop offset="50%" stop-color="#2d4533" />
+      <stop offset="100%" stop-color="#1d2e21" />
+    </linearGradient>
+    <linearGradient id="plot-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c8693f" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#c8693f" stop-opacity="0.12" />
+    </linearGradient>
+    <pattern id="survey-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#729777" stroke-width="0.75" stroke-opacity="0.25" />
+      <circle cx="0" cy="0" r="1.5" fill="#a4c2a8" fill-opacity="0.4" />
+    </pattern>
+    <pattern id="cadastral-hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="12" stroke="#c8693f" stroke-width="1.8" stroke-opacity="0.5" />
+    </pattern>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="pin-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#0e1810" flood-opacity="0.6" />
+    </filter>
+  </defs>
+
+  <!-- High-altitude GIS Satellite Terrain base -->
+  <rect width="800" height="600" fill="url(#gis-bg)" />
+  <rect width="800" height="600" fill="url(#survey-grid)" />
+
+  <!-- Agricultural & Development Parcel Outlines (Cadastral Layer) -->
+  <g stroke="#8bb190" stroke-width="1.2" stroke-opacity="0.4" fill="none">
+    <!-- Adjacent Surrounding Plots -->
+    <polygon points="40,30 220,15 260,190 60,220" fill="#29402e" fill-opacity="0.5" />
+    <polygon points="220,15 510,35 480,180 260,190" fill="#304a36" fill-opacity="0.4" />
+    <polygon points="510,35 770,20 760,210 480,180" fill="#253a2a" fill-opacity="0.5" />
+    
+    <polygon points="60,220 250,200 230,420 30,410" fill="#2c4432" fill-opacity="0.4" />
+    <polygon points="490,200 750,210 770,440 500,430" fill="#29402e" fill-opacity="0.5" />
+
+    <polygon points="30,410 230,420 240,570 40,580" fill="#253a2a" fill-opacity="0.5" />
+    <polygon points="240,420 480,430 490,575 240,570" fill="#2f4834" fill-opacity="0.4" />
+    <polygon points="500,430 770,440 760,580 490,575" fill="#263b2b" fill-opacity="0.5" />
+  </g>
+
+  <!-- Road Network & Access Corridors -->
+  <path d="M 0,205 C 240,195 500,190 800,200" stroke="#f0e9d2" stroke-width="18" stroke-opacity="0.8" fill="none" />
+  <path d="M 0,205 C 240,195 500,190 800,200" stroke="#cbb892" stroke-width="1.5" stroke-dasharray="10 8" fill="none" />
+  
+  <path d="M 485,0 C 485,200 490,400 495,600" stroke="#f0e9d2" stroke-width="14" stroke-opacity="0.8" fill="none" />
+  <path d="M 485,0 C 485,200 490,400 495,600" stroke="#cbb892" stroke-width="1.5" stroke-dasharray="8 6" fill="none" />
+
+  <!-- Natural Drainage / Canal Feature -->
+  <path d="M 120,0 C 140,120 190,260 170,440 C 150,530 180,600 180,600" stroke="#507c64" stroke-width="6" stroke-opacity="0.5" fill="none" />
+
+  <!-- FOCUS TARGET PLOT: Khasra 214/3, Survey 58 (Highlighted) -->
+  <polygon points="255,205 480,195 490,425 240,420" fill="url(#plot-fill)" />
+  <polygon points="255,205 480,195 490,425 240,420" fill="url(#cadastral-hatch)" />
+  <polygon points="255,205 480,195 490,425 240,420" stroke="#c8693f" stroke-width="3.5" fill="none" filter="url(#glow)" />
+
+  <!-- Boundary Survey Pegs / Coordinates Nodes -->
+  <g fill="#fbf7ec" stroke="#c8693f" stroke-width="2.5">
+    <circle cx="255" cy="205" r="5" />
+    <circle cx="480" cy="195" r="5" />
+    <circle cx="490" cy="425" r="5" />
+    <circle cx="240" cy="420" r="5" />
+  </g>
+
+  <!-- Plot Dimension Measurements -->
+  <g font-family="monospace" font-size="11" font-weight="600" fill="#fbf7ec">
+    <rect x="330" y="180" width="76" height="18" rx="4" fill="#1b2a1e" fill-opacity="0.85" />
+    <text x="368" y="193" text-anchor="middle">68.40 m</text>
+
+    <rect x="495" y="305" width="76" height="18" rx="4" fill="#1b2a1e" fill-opacity="0.85" />
+    <text x="533" y="318" text-anchor="middle">71.20 m</text>
+
+    <rect x="335" y="430" width="76" height="18" rx="4" fill="#1b2a1e" fill-opacity="0.85" />
+    <text x="373" y="443" text-anchor="middle">69.10 m</text>
+
+    <rect x="175" y="305" width="76" height="18" rx="4" fill="#1b2a1e" fill-opacity="0.85" />
+    <text x="213" y="318" text-anchor="middle">70.80 m</text>
+  </g>
+
+  <!-- Central Verification Radar Pulse Pin -->
+  <g transform="translate(365, 310)" filter="url(#pin-shadow)">
+    <circle r="42" fill="#c8693f" fill-opacity="0.15" />
+    <circle r="26" fill="#c8693f" fill-opacity="0.28" />
+    <circle r="14" fill="#c8693f" fill-opacity="0.4" />
+    <path d="M 0,-34 C -18,-34 -28,-19 -28,-6 C -28,14 0,38 0,38 C 0,38 28,14 28,-6 C 28,-19 18,-34 0,-34 Z" fill="#c8693f" />
+    <circle cx="0" cy="-9" r="10" fill="#fbf7ec" />
+    <circle cx="0" cy="-9" r="4.5" fill="#2d4533" />
+  </g>
+
+  <!-- GPS Coordinate HUD Overlay -->
+  <g transform="translate(26, 32)">
+    <rect width="210" height="58" rx="8" fill="#152419" fill-opacity="0.85" stroke="#729777" stroke-width="1" />
+    <text x="14" y="24" font-family="monospace" font-size="11" font-weight="600" fill="#a4c2a8">CADASTRE: SY-58 / KH-214/3</text>
+    <text x="14" y="44" font-family="monospace" font-size="12" font-weight="700" fill="#fbf7ec">12.9716° N, 77.5946° E</text>
+  </g>
+
+  <!-- Total Area HUD Tag -->
+  <g transform="translate(28, 526)">
+    <rect width="180" height="44" rx="8" fill="#152419" fill-opacity="0.85" stroke="#729777" stroke-width="1" />
+    <text x="14" y="20" font-family="monospace" font-size="10" fill="#a4c2a8">RECORDED AREA</text>
+    <text x="14" y="36" font-family="monospace" font-size="13" font-weight="700" fill="#fbf7ec">0.42 Ha (1.038 Acres)</text>
+  </g>
+
+  <!-- Compass Rose -->
+  <g transform="translate(740, 60)">
+    <circle r="30" fill="#152419" fill-opacity="0.8" stroke="#729777" stroke-width="1" />
+    <path d="M 0,-22 L 6,0 L 0,22 L -6,0 Z" fill="#729777" />
+    <path d="M 0,-22 L 6,0 L 0,0 Z" fill="#c8693f" />
+    <text x="0" y="-26" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="11" fill="#fbf7ec">N</text>
+  </g>
+</svg>

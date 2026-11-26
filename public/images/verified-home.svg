@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="ver-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdfbf7" />
+      <stop offset="100%" stop-color="#eee4d2" />
+    </linearGradient>
+    <linearGradient id="folder-cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2d4533" />
+      <stop offset="100%" stop-color="#18281d" />
+    </linearGradient>
+    <linearGradient id="gold-foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="50%" stop-color="#fff2a8" />
+      <stop offset="100%" stop-color="#aa820a" />
+    </linearGradient>
+    <filter id="ver-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1e2c21" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#ver-bg)" />
+  
+  <!-- Subtle Architectural Drafting Grid -->
+  <g stroke="#d9cbba" stroke-width="0.75" opacity="0.4">
+    <circle cx="400" cy="300" r="280" fill="none" />
+    <circle cx="400" cy="300" r="200" fill="none" />
+    <circle cx="400" cy="300" r="120" fill="none" />
+  </g>
+
+  <!-- Complete Due Diligence Executive Binder / Dossier -->
+  <g transform="translate(190, 60)" filter="url(#ver-shadow)">
+    <!-- Binder Folder -->
+    <rect width="420" height="480" rx="16" fill="url(#folder-cover)" stroke="#46664e" stroke-width="2" />
+    
+    <!-- Spine Accent -->
+    <rect x="0" y="0" width="36" height="480" rx="6" fill="#132017" />
+    <circle cx="18" cy="80" r="4" fill="#8ca893" />
+    <circle cx="18" cy="240" r="4" fill="#8ca893" />
+    <circle cx="18" cy="400" r="4" fill="#8ca893" />
+
+    <!-- Embossed Gold Foil Emblem on Binder Cover -->
+    <circle cx="230" cy="190" r="54" fill="none" stroke="url(#gold-foil)" stroke-width="3" />
+    <circle cx="230" cy="190" r="46" fill="#18291e" stroke="url(#gold-foil)" stroke-width="1" />
+    
+    <!-- Shield Icon in Center -->
+    <path d="M 230,158 L 254,170 C 254,198 230,218 230,224 C 230,218 206,198 206,170 Z" fill="url(#gold-foil)" />
+    <path d="M 222,188 L 228,194 L 240,180" stroke="#18291e" stroke-width="3" fill="none" stroke-linecap="round" />
+
+    <!-- Gold Foil Typography -->
+    <text x="230" y="275" text-anchor="middle" font-family="serif" font-size="20" font-weight="700" fill="url(#gold-foil)" letter-spacing="1">BHOOMI VERIFY</text>
+    <text x="230" y="296" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#a4c2a8" letter-spacing="2">DUE DILIGENCE DOSSIER</text>
+    
+    <!-- Report ID & Status Plate -->
+    <rect x="80" y="340" width="300" height="60" rx="8" fill="#111d15" stroke="#36503c" stroke-width="1.2" />
+    <text x="100" y="362" font-family="monospace" font-size="10" fill="#a4c2a8">DOSSIER REF: DD-2026-0417</text>
+    <text x="100" y="384" font-family="sans-serif" font-size="14" font-weight="700" fill="#fbf7ec">STATUS: VERIFIED &amp; CERTIFIED</text>
+    <circle cx="350" cy="370" r="10" fill="#4d8c5b" />
+    <path d="M 345,370 L 348,373 L 355,366" stroke="#fbf7ec" stroke-width="2" fill="none" stroke-linecap="round" />
+  </g>
+</svg>

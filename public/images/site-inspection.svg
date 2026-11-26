@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="insp-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#243828" />
+      <stop offset="60%" stop-color="#344d3a" />
+      <stop offset="100%" stop-color="#1b2a1e" />
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#385e50" />
+      <stop offset="50%" stop-color="#6fa38c" />
+      <stop offset="100%" stop-color="#20382e" />
+    </linearGradient>
+    <filter id="inst-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#0a140d" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#insp-bg)" />
+  
+  <!-- Cadastral Contour Lines -->
+  <g stroke="#729777" stroke-width="1" opacity="0.25" fill="none">
+    <ellipse cx="400" cy="300" rx="360" ry="240" />
+    <ellipse cx="400" cy="300" rx="280" ry="180" />
+    <ellipse cx="400" cy="300" rx="190" ry="120" />
+  </g>
+
+  <!-- Laser Rangefinder Beam -->
+  <line x1="400" y1="210" x2="760" y2="120" stroke="#c8693f" stroke-width="2.5" stroke-dasharray="6 4" />
+  <circle cx="760" cy="120" r="10" fill="#c8693f" fill-opacity="0.3" />
+  <circle cx="760" cy="120" r="4" fill="#c8693f" />
+
+  <!-- Electronic Total Station (High Precision Digital Survey Instrument) -->
+  <g filter="url(#inst-shadow)">
+    <!-- Tripod Legs (Industrial Aluminium/Carbon) -->
+    <line x1="390" y1="310" x2="220" y2="580" stroke="#f0e9d6" stroke-width="10" stroke-linecap="round" />
+    <line x1="390" y1="310" x2="220" y2="580" stroke="#bdae95" stroke-width="4" stroke-linecap="round" />
+    
+    <line x1="410" y1="310" x2="580" y2="580" stroke="#f0e9d6" stroke-width="10" stroke-linecap="round" />
+    <line x1="410" y1="310" x2="580" y2="580" stroke="#bdae95" stroke-width="4" stroke-linecap="round" />
+
+    <line x1="400" y1="310" x2="400" y2="590" stroke="#cfc3ab" stroke-width="8" stroke-linecap="round" />
+
+    <!-- Tribrach & Base Plate -->
+    <polygon points="360,315 440,315 425,290 375,290" fill="#2e4233" stroke="#f0e9d6" stroke-width="2" />
+
+    <!-- Instrument Body Housing (High-Vis Enterprise Forest Green & Terracotta) -->
+    <rect x="365" y="170" width="70" height="120" rx="8" fill="#c8693f" stroke="#6b3017" stroke-width="2" />
+    <rect x="375" y="180" width="50" height="70" rx="4" fill="#243828" />
+
+    <!-- Digital Touchscreen Display on Instrument -->
+    <rect x="380" y="188" width="40" height="34" rx="2" fill="#588569" />
+    <text x="400" y="202" text-anchor="middle" font-family="monospace" font-size="6" fill="#fbf7ec">GPS FIX</text>
+    <text x="400" y="212" text-anchor="middle" font-family="monospace" font-size="7" font-weight="700" fill="#fbf7ec">±0.004m</text>
+
+    <!-- Optical Objective Telescope Barrel -->
+    <polygon points="350,205 450,205 445,225 355,225" fill="#18271d" />
+    <ellipse cx="445" cy="215" rx="6" ry="10" fill="url(#lens)" stroke="#fbf7ec" stroke-width="1" />
+  </g>
+
+  <!-- Inspector Digital Surveyor Tablet HUD in Foreground -->
+  <g transform="translate(60, 370)" filter="url(#inst-shadow)">
+    <rect width="240" height="180" rx="14" fill="#111d14" stroke="#729777" stroke-width="2" />
+    <rect x="12" y="14" width="216" height="152" rx="8" fill="#1d2e22" />
+    
+    <text x="24" y="34" font-family="monospace" font-size="10" font-weight="700" fill="#a4c2a8">DIGITAL SITE SURVEY</text>
+    <text x="24" y="52" font-family="sans-serif" font-size="13" font-weight="700" fill="#fbf7ec">Boundary Verification</text>
+
+    <!-- Mini Cadastral Map in Tablet -->
+    <polygon points="40,135 120,75 190,90 160,145" fill="#c8693f" fill-opacity="0.35" stroke="#c8693f" stroke-width="2" />
+    <circle cx="120" cy="75" r="4" fill="#fbf7ec" />
+    <circle cx="190" cy="90" r="4" fill="#fbf7ec" />
+    <circle cx="160" cy="145" r="4" fill="#fbf7ec" />
+    <circle cx="40" cy="135" r="4" fill="#fbf7ec" />
+    
+    <text x="135" y="130" font-family="monospace" font-size="9" fill="#a4c2a8">AREA: 99.4% MATCH</text>
+  </g>
+</svg>

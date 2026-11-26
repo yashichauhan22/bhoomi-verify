@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Rounded Forest Green Badge -->
+  <rect width="64" height="64" rx="16" fill="#2d4a36" />
+  
+  <!-- Subtle Inner Border -->
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#44684f" stroke-width="2" />
+  
+  <!-- Cadastral Plot Boundary Hexagon -->
+  <path d="M32 11 L51 21.5 V42.5 L32 53 L13 42.5 V21.5 Z" stroke="#a3cca8" stroke-width="3" stroke-linejoin="round" fill="#253e2d" />
+  
+  <!-- Verification Checkmark (Bhoomi Verify) -->
+  <path d="M23 32.5 L29 38.5 L42 24.5" stroke="#ffffff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Small Golden Pin Dot at Apex -->
+  <circle cx="32" cy="11" r="2.5" fill="#d97746" />
+</svg>
