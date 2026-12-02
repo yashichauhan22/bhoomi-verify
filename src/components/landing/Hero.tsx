@@ -11,23 +11,22 @@ import { Skyline } from "./Skyline";
 
 // Facts about how the platform investigates
 const STATS = [
-  { value: 9, label: "Specialised AI agents" },
-  { value: 27, label: "State registries synced" },
-  { value: 4, label: "Verification pipeline steps" },
+  { value: 9, label: "Specialised AI Agents" },
+  { value: 27, label: "State & Central Registries Synced" },
+  { value: 4, label: "Verification Pipeline Steps" },
 ] as const;
 
 type Word = { text: string; em?: boolean };
 
 const HEADLINE: Word[] = [
+  { text: "Check" },
+  { text: "every" },
+  { text: "record." },
   { text: "Before" },
   { text: "you" },
-  { text: "buy" },
-  { text: "a" },
-  { text: "property," },
-  { text: "know", em: true },
-  { text: "everything", em: true },
-  { text: "about" },
-  { text: "it." },
+  { text: "pay", em: true },
+  { text: "a", em: true },
+  { text: "rupee.", em: true },
 ];
 
 type HeroProps = {
@@ -41,7 +40,7 @@ export function Hero({ onOpenReport }: HeroProps) {
     <section
       ref={ref}
       id="top"
-      className="relative overflow-hidden bg-hero pt-28 pb-36 sm:pt-36 sm:pb-44 lg:pb-48"
+      className="relative overflow-hidden bg-hero pt-26 pb-28 sm:pt-32 sm:pb-36 lg:pb-40"
     >
       <div className="pointer-events-none absolute inset-0 bg-survey-grid [mask-image:radial-gradient(ellipse_at_top_right,black_20%,transparent_70%)]" />
       {/* Warm ambient atmospheric color washes */}
@@ -85,14 +84,14 @@ export function Hero({ onOpenReport }: HeroProps) {
 
           <Reveal delay={350}>
             <p className="mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground sm:text-lg">
-              Investigate registered ownership records, land mutation papers, court dockets, RERA compliance, and municipal approvals before signing or transferring funds.
+              Verify registered deeds, land mutations, court cases, RERA approvals, and bank liens in minutes. Know the real story before you sign or transfer token money.
             </p>
           </Reveal>
 
           <Reveal delay={450} className="mt-8 flex flex-col gap-3.5 sm:flex-row">
             <Button asChild variant="hero" size="xl">
               <a href="#search" className="gap-2">
-                Start Property Investigation <ArrowRight className="size-4" />
+                Start Property Check <ArrowRight className="size-4" />
               </a>
             </Button>
             {onOpenReport && (
@@ -114,13 +113,13 @@ export function Hero({ onOpenReport }: HeroProps) {
             className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground"
           >
             <span className="flex items-center gap-1.5 font-medium text-foreground/90">
-              <CheckCircle2 className="size-3.5 text-risk-low" /> 100% Public Record Grounding
+              <CheckCircle2 className="size-3.5 text-risk-low" /> 100% Official Records
             </span>
             <span className="flex items-center gap-1.5 font-medium text-foreground/90">
-              <CheckCircle2 className="size-3.5 text-risk-low" /> e-Courts &amp; RERA Synchronised
+              <CheckCircle2 className="size-3.5 text-risk-low" /> Synced with e-Courts &amp; RERA
             </span>
             <span className="flex items-center gap-1.5 font-medium text-foreground/90">
-              <ShieldCheck className="size-3.5 text-primary" /> Independent &amp; Zero Broker Bias
+              <ShieldCheck className="size-3.5 text-primary" /> Zero Broker Bias
             </span>
           </Reveal>
 

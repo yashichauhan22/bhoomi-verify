@@ -30,21 +30,21 @@ export function FinalReportPreview({ onOpenReport }: FinalReportPreviewProps) {
   };
 
   return (
-    <section id="report" className="relative scroll-mt-20 py-16 sm:py-24 bg-secondary/35 border-t border-border overflow-hidden">
+    <section id="report" className="relative scroll-mt-20 py-14 sm:py-20 bg-secondary/35 border-t border-border overflow-hidden">
       {/* Subtle colorful ambient backdrop */}
       <div className="pointer-events-none absolute -top-36 left-1/3 size-[30rem] rounded-full bg-primary/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-36 right-1/4 size-[28rem] rounded-full bg-terracotta/10 blur-3xl" />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
-          eyebrow="Deliverable Preview"
+          eyebrow="Report Preview"
           title={
             <>
-              What Your Final Report{" "}
-              <em className="font-normal text-primary italic">Actually Looks Like</em>
+              See what you{" "}
+              <em className="font-normal text-primary italic">actually get.</em>
             </>
           }
-          intro="Every search synthesises into a 14-page, evidence-backed report with title continuity graphs, encumbrance certificates, court citations, and statutory approvals."
+          intro="Every search generates a 14-page, evidence-backed report with title continuity graphs, encumbrance certificates, court citations, and statutory approvals."
           align="center"
         />
 
@@ -129,13 +129,13 @@ export function FinalReportPreview({ onOpenReport }: FinalReportPreviewProps) {
                   <div className="flex items-center justify-between">
                     <span className="text-muted-foreground text-[11px]">30-Yr Deed Chain</span>
                     <span className="rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold px-2 py-0.5 text-[10px] border border-emerald-500/20">
-                      ✓ 4 Deeds Clean
+                      ✓ Verified (4 Deeds Clean)
                     </span>
                   </div>
                   <div className="border-t border-border/60 pt-2 flex items-center justify-between">
                     <span className="text-muted-foreground text-[11px]">CERSAI Bank Lien</span>
                     <span className="rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold px-2 py-0.5 text-[10px] border border-emerald-500/20">
-                      ✓ Nil Encumbrance
+                      ✓ Verified (Nil Encumbrance)
                     </span>
                   </div>
                   <div className="border-t border-border/60 pt-2 flex items-center justify-between">
@@ -147,7 +147,7 @@ export function FinalReportPreview({ onOpenReport }: FinalReportPreviewProps) {
                   <div className="border-t border-border/60 pt-2 flex items-center justify-between">
                     <span className="text-muted-foreground text-[11px]">RERA Escrow</span>
                     <span className="rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 font-semibold px-2 py-0.5 text-[10px] border border-emerald-500/20">
-                      ✓ Compliant
+                      ✓ Verified (Compliant)
                     </span>
                   </div>
                 </div>

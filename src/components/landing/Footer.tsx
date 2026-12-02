@@ -43,8 +43,8 @@ export function Footer() {
           <div className="max-w-md">
             <Logo />
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Automated AI property due diligence platform. Cross-referencing 27 state land registries,
-              e-Courts litigation records, and RERA compliance before you buy.
+              Bhoomi Verify is an automated AI property due diligence platform cross-referencing 27 state land
+              registries, e-Courts litigation records, and RERA compliance before you buy.
             </p>
             <p className="font-display mt-3 text-base text-primary italic">{BRAND.coreMessage}</p>
           </div>

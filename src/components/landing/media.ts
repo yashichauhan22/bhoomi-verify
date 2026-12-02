@@ -24,8 +24,52 @@ export const MEDIA = {
     alt: "High-rise housing society towers surrounding central clubhouse and podium",
   },
   condo: {
-    src: "/images/society-condo.jpg",
-    alt: "Contemporary luxury high-rise condominium society towers",
+    src: "/images/ats-picturesque-noida.jpg",
+    alt: "Modern high-rise residential housing society towers against clear daylight sky",
+  },
+  atsPicturesque: {
+    src: "/images/ats-picturesque-noida.jpg",
+    alt: "ATS Picturesque Reprieves modern residential apartment towers in Noida",
+  },
+  sobhaDreamAcres: {
+    src: "/images/sobha-dream-acres.jpg",
+    alt: "Sobha Dream Acres multi-tower residential township complex in Bengaluru",
+  },
+  godrejWoods: {
+    src: "/images/godrej-woods-noida.jpg",
+    alt: "Godrej Woods residential apartment towers surrounded by lush green canopy",
+  },
+  dlfCamellias: {
+    src: "/images/dlf-camellias-gurugram.jpg",
+    alt: "DLF The Camellias contemporary luxury glass high-rise tower facade",
+  },
+  atsKnightsbridge: {
+    src: "/images/ats-knightsbridge.jpg",
+    alt: "ATS Knightsbridge twin luxury residential skyscrapers illuminated at twilight",
+  },
+  golfCourseExt: {
+    src: "/images/gurugram-golf-extension.jpg",
+    alt: "Golf Course Extension Road mixed-use commercial and residential complex in Gurugram",
+  },
+  koramangalaHouse: {
+    src: "/images/residential.jpg",
+    alt: "Independent urban residence framed by mature shade trees in Koramangala",
+  },
+  sohnaParcel: {
+    src: "/images/sohna-foothills-parcel.jpg",
+    alt: "Aerial view of demarcated residential land parcel near Aravalli foothills in Sohna",
+  },
+  surveyPlot: {
+    src: "/images/survey-demarcated-plot.jpg",
+    alt: "Drone view of demarcated corner land parcel with boundary wall and paved road access",
+  },
+  verifiedHome: {
+    src: "/images/verified-home.jpg",
+    alt: "Verified contemporary white residential estate under clear skies",
+  },
+  urbanSkyline: {
+    src: "/images/hero-survey.jpg",
+    alt: "Golden hour urban skyline showing planned high-rise residential and commercial districts",
   },
   gated: {
     src: "/images/society-gate.jpg",

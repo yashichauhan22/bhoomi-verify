@@ -27,7 +27,7 @@ const STEPS = [
     step: "02",
     icon: Network,
     title: "Cross-Query 27 Registries",
-    desc: "Autonomous agents scan SRO deed registers, Bhoomi / Bhulekh land mutation, and e-Courts dockets.",
+    desc: "Autonomous agents scan SRO deed registers, Bhoomi or Bhulekh land mutations, and e-Courts dockets in real time.",
     badge: "Real-Time Sync",
     stepColor: "bg-terracotta text-white",
     accentTone: "text-terracotta",
@@ -38,7 +38,7 @@ const STEPS = [
     step: "03",
     icon: GitCompareArrows,
     title: "Detect Risks & Liens",
-    desc: "Algorithms highlight broken title chains, undisclosed bank mortgages, boundary mismatches, and pending stays.",
+    desc: "Algorithms catch broken title chains, undisclosed bank mortgages, boundary mismatches, and pending stay orders.",
     badge: "Risk Analysis",
     stepColor: "bg-amber-600 text-white",
     accentTone: "text-amber-700 dark:text-amber-400",
@@ -49,7 +49,7 @@ const STEPS = [
     step: "04",
     icon: FileCheck2,
     title: "Download Verified Dossier",
-    desc: "Receive a court-ready due diligence report citing registered document numbers and government portal links.",
+    desc: "Receive a court-ready due diligence report citing registered document numbers and direct government portal links.",
     badge: "Evidence-Backed",
     stepColor: "bg-emerald-600 text-white",
     accentTone: "text-emerald-700 dark:text-emerald-400",
@@ -60,7 +60,7 @@ const STEPS = [
 
 export function Workflow() {
   return (
-    <section id="workflow" className="relative scroll-mt-20 overflow-hidden bg-secondary/35 py-16 sm:py-24 border-y border-border">
+    <section id="workflow" className="relative scroll-mt-20 overflow-hidden bg-secondary/35 py-14 sm:py-20 border-y border-border">
       {/* Decorative colored glow orbs */}
       <div className="pointer-events-none absolute -top-32 left-1/4 size-[26rem] rounded-full bg-primary/10 blur-3xl" />
       <div className="pointer-events-none absolute -bottom-32 right-1/4 size-[26rem] rounded-full bg-terracotta/10 blur-3xl" />
@@ -68,14 +68,14 @@ export function Workflow() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           align="center"
-          eyebrow="Verification Workflow"
+          eyebrow="How It Works"
           title={
             <>
-              How Bhoomi Verify{" "}
-              <em className="font-normal text-primary italic">Protects Your Investment</em>
+              Four automated steps.{" "}
+              <em className="font-normal text-primary italic">Complete legal clarity.</em>
             </>
           }
-          intro="Four automated steps from search query to an evidence-backed property due diligence dossier."
+          intro="Go from a simple property search to a court-ready legal dossier in minutes."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

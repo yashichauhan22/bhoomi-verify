@@ -1,18 +1,18 @@
 import { ShieldCheck, Database, Scale, Landmark, FileText, CheckCircle2 } from "lucide-react";
 
 const REGISTRIES = [
-  { name: "UP Bhulekh (Land Records)", state: "Uttar Pradesh", type: "RoR / Jamabandi", icon: Database },
-  { name: "e-Courts CIS 3.0 (HC & District)", state: "Pan-India", type: "Litigation Docket", icon: Scale },
-  { name: "UP-RERA Project Dossiers", state: "Uttar Pradesh", type: "Developer Compliance", icon: ShieldCheck },
-  { name: "CERSAI Encumbrance Registry", state: "National (DFS)", type: "Equitable Mortgages", icon: Landmark },
-  { name: "Delhi High Court Electronic Registry", state: "NCT Delhi", type: "Writ & Commercial Suits", icon: Scale },
-  { name: "Karnataka Bhoomi & Kaveri 2.0", state: "Karnataka", type: "Sub-Registrar Deeds", icon: FileText },
-  { name: "MahaRERA & IGR Maharashtra", state: "Maharashtra", type: "Title & Completion", icon: ShieldCheck },
-  { name: "Telangana Dharani Integrated Portal", state: "Telangana", type: "Cadastral Records", icon: Database },
-  { name: "Noida & Greater Noida Masterplan GIS", state: "NCR", type: "Zoning & Sanctions", icon: Landmark },
-  { name: "West Bengal BanglarBhumi", state: "West Bengal", type: "Khatian & Plot Ledger", icon: Database },
-  { name: "DTCP Haryana & HRERA", state: "Haryana", type: "Licensing & Colony Approvals", icon: ShieldCheck },
-  { name: "Sub-Registrar Office (SRO) Index-II", state: "Multi-State", type: "30-Yr Registered Encumbrances", icon: FileText },
+  { name: "UP Bhulekh (Land Records)", state: "Uttar Pradesh", type: "RoR & Jamabandi extracts", icon: Database },
+  { name: "e-Courts CIS 3.0 (HC & District)", state: "Pan-India", type: "Civil & criminal litigation dockets", icon: Scale },
+  { name: "UP-RERA Project Dossiers", state: "Uttar Pradesh", type: "Developer & project compliance", icon: ShieldCheck },
+  { name: "CERSAI Encumbrance Registry", state: "National (DFS)", type: "Equitable bank mortgages & charges", icon: Landmark },
+  { name: "Delhi High Court Electronic Registry", state: "NCT Delhi", type: "Writ petitions & commercial suits", icon: Scale },
+  { name: "Karnataka Bhoomi & Kaveri 2.0", state: "Karnataka", type: "RTC mutation & Sub-Registrar deeds", icon: FileText },
+  { name: "MahaRERA & IGR Maharashtra", state: "Maharashtra", type: "Title chain & completion certificates", icon: ShieldCheck },
+  { name: "Telangana Dharani Integrated Portal", state: "Telangana", type: "Cadastral & land ownership records", icon: Database },
+  { name: "Noida & Greater Noida Masterplan GIS", state: "NCR", type: "Zoning & layout sanctions", icon: Landmark },
+  { name: "West Bengal BanglarBhumi", state: "West Bengal", type: "Khatian & plot ledger records", icon: Database },
+  { name: "DTCP Haryana & HRERA", state: "Haryana", type: "Licensing & colony approvals", icon: ShieldCheck },
+  { name: "Sub-Registrar Office (SRO) Index-II", state: "Multi-State", type: "30-Year registered encumbrances", icon: FileText },
 ];
 
 export function RegistryMarquee() {

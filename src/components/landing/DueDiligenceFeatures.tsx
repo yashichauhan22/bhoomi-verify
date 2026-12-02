@@ -44,8 +44,8 @@ const FEATURES: FeatureItem[] = [
     icon: LandPlot,
     title: "Land Cadastre & RTC Mutation",
     category: "Bhoomi & Bhulekh",
-    desc: "Cross-checks Tehsildar mutation entries, survey & khasra boundaries, and land classification against physical GPS plot coordinates.",
-    stat: "100%",
+    desc: "Cross-checks Tehsildar mutation entries, survey and khasra boundaries, and land classification against physical GPS plot coordinates.",
+    stat: "100% Match",
     statLabel: "Boundary Match",
     tone: "text-terracotta",
     image: "land",
@@ -55,7 +55,7 @@ const FEATURES: FeatureItem[] = [
     icon: Stamp,
     title: "Encumbrance & Mortgage Audit",
     category: "SRO & CERSAI",
-    desc: "Scans SRO Form-15 register and central bank registries to ensure developer or previous owner bank charges are fully satisfied before token advance.",
+    desc: "Scans SRO Form-15 register and central bank registries to confirm developer or seller bank charges are cleared before token advance.",
     stat: "Form 15",
     statLabel: "Encumbrance Audit",
     tone: "text-risk-moderate",
@@ -66,8 +66,8 @@ const FEATURES: FeatureItem[] = [
     icon: Gavel,
     title: "Court Litigation Radar Scan",
     category: "e-Courts CIS 3.0",
-    desc: "Searches High Court and District Court civil dockets for stay orders, coparcener dispute suits, or lis pendens affecting the property parcel.",
-    stat: "Zero",
+    desc: "Searches High Court and District Court civil dockets for stay orders, coparcener dispute suits, or lis pendens affecting the parcel.",
+    stat: "Zero Stays",
     statLabel: "Lis Pendens",
     tone: "text-risk-low",
     image: "courtLitigation",
@@ -88,8 +88,8 @@ const FEATURES: FeatureItem[] = [
     icon: ShieldCheck,
     title: "Evidence-Backed Report Dossier",
     category: "Legal Reliability",
-    desc: "Every finding references registered deed document numbers, CNR court docket codes, and government portal timestamps with zero broker bias.",
-    stat: "Evidence",
+    desc: "Every finding cites registered deed document numbers, CNR court docket codes, and government portal timestamps with zero broker bias.",
+    stat: "100% Grounded",
     statLabel: "100% Grounded",
     tone: "text-risk-low",
     image: "reportDossier",
@@ -99,7 +99,7 @@ const FEATURES: FeatureItem[] = [
 
 export function DueDiligenceFeatures() {
   return (
-    <section id="features" className="relative scroll-mt-20 overflow-hidden bg-paper py-16 sm:py-24">
+    <section id="features" className="relative scroll-mt-20 overflow-hidden bg-paper py-14 sm:py-20">
       {/* Subtle background glow */}
       <div className="pointer-events-none absolute -top-40 right-10 size-[32rem] rounded-full bg-primary/5 blur-3xl" />
       <div className="pointer-events-none absolute bottom-10 left-10 size-[28rem] rounded-full bg-terracotta/5 blur-3xl" />
@@ -107,11 +107,11 @@ export function DueDiligenceFeatures() {
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <SectionHeading
           align="center"
-          eyebrow="Key Due Diligence Features"
+          eyebrow="Six Core Checks"
           title={
             <>
-              Six Critical Checks.{" "}
-              <em className="font-normal text-primary italic">Zero Unpleasant Surprises.</em>
+              Deep legal checks.{" "}
+              <em className="font-normal text-primary italic">Zero unpleasant surprises.</em>
             </>
           }
           intro="Comprehensive legal, revenue, and structural checks grounded in authentic public records."

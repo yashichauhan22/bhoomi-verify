@@ -199,10 +199,10 @@ export function OfficerFloatingBuddy() {
           timestamp: "Just now",
           action: matched.actionLabel
             ? {
-                label: matched.actionLabel,
-                href: matched.actionHref,
-                onClick: () => setIsOpen(false),
-              }
+              label: matched.actionLabel,
+              href: matched.actionHref,
+              onClick: () => setIsOpen(false),
+            }
             : undefined,
         },
       ]);

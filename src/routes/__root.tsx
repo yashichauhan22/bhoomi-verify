@@ -82,7 +82,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Bhoomi Verify — AI Property Due Diligence" },
+      { title: "Bhoomi Verify — AI Property Due Diligence Platform" },
       {
         name: "description",
         content: "AI-powered property due diligence: ownership, land records, litigation and compliance in one report.",
